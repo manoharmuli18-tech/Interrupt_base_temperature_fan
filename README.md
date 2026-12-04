@@ -38,7 +38,7 @@
 
 ## My Experience:-
 - Detailed explanation and my rectified mistakes:-
-- https://homeautomationesp32.blogspot.com/2026/06/home-automation-using-esp32.html
+- https://homeautomationesp32.blogspot.com/2026/12/interruptbasedtemperaturefan.html
 
 ## Licence:-
 
